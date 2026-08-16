@@ -1,0 +1,28 @@
+# Maven
+/target/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*.swn
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test Reports
+test-output/
+surefire-reports/
+
+# Environment
+.env
+*.log

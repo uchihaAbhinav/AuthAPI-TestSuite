@@ -1,0 +1,12 @@
+{
+  "name": "authapi-mock-server",
+  "version": "1.0.0",
+  "description": "Mock API server for AuthAPI test suite",
+  "main": "mock-server.js",
+  "scripts": {
+    "start": "node mock-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
